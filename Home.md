@@ -1,32 +1,45 @@
 # Welcome to the Health-RI Imaging Community.
 
-1. Upcoming Meetings
-1. Past Meetings
-1. Proposed Topics
+1. [Upcoming Meetings](#upcoming-meetings)
+1. [Past Meetings](#past-meetings)
+1. [Proposed Topics](#proposed-topics)
 
+
+***
 
 # Upcoming Meetings
 
 ## 2021-12-09 [14:00 - 16:00] The Beginning ...
+**Notes**: ...
 
-* Introductie
-* Hoe te communiceren
+**Where**: Online (link will be shared)
+
+**Agenda:**
+* Introduction [Talk: Stefan Klein]
+* Means of communication [Open discussion]
   * Slack
   * Mailing list
   * Anders
-1. Mogelijkheid documentatie
-* GIT repo
-* WIKI
-* Andere behoeftes
+* Documentation/knowledge sharing options [Open discussion]
+  * GIT repo
+  * WIKI
+  * Andere behoeftes
+* Organisation of the Health-RI XNAT [Talk: Ruud Ross]
+  * Hosting
+  * Helpdesk
+  * Security/Risk assessments
+* Researcher/user perspective [Talk: Martijn Starmans]
+  * Using XNAT
+  * Which tools?
+* Closure
 
-1. Praatje Ruud over organisatie 
-* Hosting
-* Helpdesk
-* Security/Risk assessments
+# Past Meetings
 
-1. Praatje Martijn Starmans
-* Gebruik XNAT
-* Gebruikte tooling?
 
-1. Afsluiting
+
+
+# Proposed Topics
+
+
+
 
